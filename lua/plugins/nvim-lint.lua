@@ -7,15 +7,9 @@ return {
     linters_by_ft = {
       markdown = { "markdownlint" },
       python = { "ruff" },
-      javascript = { "prettier" },
-      html = { "prettier" },
+      html = { "djlint" },
       dockerfile = { "hadolint" },
       twig = { "twigcs" },
     },
-    -- linters = {
-    --   ["markdownlint-cli2"] = {
-    --     args = { "--config", HOME .. "/.markdownlint-cli2.yaml", "--" },
-    --   },
-    -- },
   },
 }
